@@ -19,7 +19,10 @@ function setup() {
 }
 
 function draw() {
-  background(220);
+  background(50);
+  fill('forestgreen') 
+  rect(0,0,40,height);
+  rect(width-40,0,40,height); 
 
   if (gameState == "START") {
     // Rita upp startsida

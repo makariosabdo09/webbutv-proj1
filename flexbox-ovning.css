@@ -147,34 +147,42 @@ header a:hover {
 }
 
 .nav-list-1 {
- display:flex;
- list-style: none;
- gap
+  display: flex;
+  list-style: none;
+  gap:20px;
 }
 
 
 /* --- ÖVNING 2: Centrerad Header --- */
-.header-2 {
-
+.header-2 { 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:15px;
 }
 
 .nav-list-2 {
-
+  display: flex;
+  gap:24px;
+  flex-wrap: wrap;
+  justify-content: center;
+  list-style: none;
 }
 
 
 /* --- ÖVNING 3: Tre-delad Header --- */
 .header-3 {
-
+  
 }
 
 .nav-list-3 {
-
+  gap:20px;
 }
 
 
 /* --- ÖVNING 4: Sidfot --- */
 .footer-columns {
+  gap:30px;
 
 }
 
